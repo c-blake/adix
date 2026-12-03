@@ -26,7 +26,12 @@
 # optimized in non-CPU-portable ways.  PRs for such are not only welcome, but
 # actively solicited.  This is a space optimization almost all know about yet
 # few use (since impls are just not handy or may be slow).  Thus it is not a bad
-# choice for Nim stdlib inclusion, especially with per CPU speed forks.
+# choice for Nim stdlib inclusion, especially with per CPU speed forks.  Other
+# PLangs have spotty support and names for the idea proliferated. Ada allows
+# `array (...) of U5 with Component_Size => 5` for 5 bit numbers.  Zig has
+# `std.mem.(read|write)PackedInt*`.  Sometimes they're called compact/packed
+# integer arrays/vectors, bitstrings, or bit field arrays/vectors { though "bit
+# field" after bit fields in C/... structs can missuggest size irregularity. }
 
 import bitop
 const iBit = 8 * sizeof(int)
