@@ -1,12 +1,12 @@
 # Package
-version     = "0.7.8"
+version     = "0.7.9"
 author      = "Charles Blake"
 description = "An Adaptive Index Library for Nim"
 license     = "MIT/ISC"
 
 # Deps
 requires    "nim >= 2.0.0"
-requires    "cligen >= 1.9.7"
+requires    "cligen >= 1.12.0"
 skipDirs    = @[ "tests" ]
 
 # Older Nim must use adix < 0.5.5 & comment out the below `bin`.
